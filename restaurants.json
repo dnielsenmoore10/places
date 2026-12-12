@@ -830,5 +830,37 @@
     "lng": -74.0088126,
     "ig_url": "https://www.instagram.com/reel/C6tV3NAuAum/",
     "notes": "A classic, long-standing diner nestled in the historic Meatpacking District."
+  },
+  {
+    "name": "Do Not Disturb",
+    "location": "222 Sullivan St, Greenwich Village, Manhattan, NY 10012",
+    "lat": 40.729591,
+    "lng": -73.999895,
+    "ig_url": "https://www.instagram.com/reel/DLyOZBwuk-R/",
+    "notes": "@donotdisturb.ny — Food and drinks 10/10, great vibe."
+  },
+  {
+    "name": "Ban Ban Shop",
+    "location": "820 Amsterdam Ave, Upper West Side, Manhattan, NY 10025",
+    "lat": 40.796334,
+    "lng": -73.968578,
+    "ig_url": "https://www.instagram.com/reel/C9D6XIjvpuq/",
+    "notes": "$3 bao bun happy hour every day from 3pm-6pm on the Upper West Side."
+  },
+  {
+    "name": "Gnocchi on 9th",
+    "location": "326 E 9th St, East Village, Manhattan, NY 10003",
+    "lat": 40.728827,
+    "lng": -73.986598,
+    "ig_url": "https://www.instagram.com/reel/C6WRjkertwB/",
+    "notes": "$10 takeout gnocchi with Pomodoro or Vodka sauce (optional burrata)."
+  },
+  {
+    "name": "El Sazón RD",
+    "location": "109 Ludlow St, Lower East Side, Manhattan, NY 10002",
+    "lat": 40.719415,
+    "lng": -73.98893,
+    "ig_url": "https://www.instagram.com/reel/C7E0rytOH9w/",
+    "notes": "$10 Dominican smashburger (@elsazon_rd83)."
   }
 ]
