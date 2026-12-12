@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f4">
+    <title>NYC Restaurant Map</title>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://basemaps.cartocdn.com">
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    >
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="NYC Restaurant Map home">
+          <span class="brand-mark" aria-hidden="true">fork</span>
+          <span>
+            <strong>City Table</strong>
+            <small>A map of saved places</small>
+          </span>
+        </a>
+        <div class="topbar-actions">
+          <span class="place-count" id="place-count" aria-live="polite">Loading places…</span>
+          <button class="button button-locate" id="locate-button" type="button">
+            <span aria-hidden="true">◎</span> Locate me
+          </button>
+          <button
+            class="button button-toggle"
+            id="sidebar-toggle"
+            type="button"
+            aria-controls="sidebar"
+            aria-expanded="true"
+          >
+            Hide list
+          </button>
+        </div>
+      </header>
+
+      <div class="workspace" id="workspace">
+        <aside class="sidebar" id="sidebar" aria-label="Restaurant list">
+          <div class="sidebar-heading">
+            <p class="eyebrow">YOUR NYC SHORTLIST</p>
+            <h1>Find your next favorite</h1>
+            <p class="intro">A little inspiration, one neighborhood at a time.</p>
+            <label class="search">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <span class="visually-hidden">Search restaurants</span>
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Search name, area, notes…"
+                autocomplete="off"
+              >
+              <kbd>/</kbd>
+            </label>
+            <p class="result-count" id="result-count" aria-live="polite"></p>
+          </div>
+          <div class="restaurant-list" id="restaurant-list" aria-live="polite">
+            <p class="empty-state">Loading your saved places…</p>
+          </div>
+          <div class="sidebar-footer">
+            <span class="map-dot" aria-hidden="true"></span>
+            <span>Made for wandering</span>
+          </div>
+        </aside>
+
+        <section class="map-panel" aria-label="Restaurant map">
+          <div id="map" role="application" aria-label="Interactive map of restaurants in New York City"></div>
+          <div class="map-message" id="map-message" role="status" hidden></div>
+        </section>
+      </div>
+    </main>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

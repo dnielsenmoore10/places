@@ -1,0 +1,6 @@
+saved_collections.json
+restaurants_raw.json
+needs_review.json
+__pycache__/
+.DS_Store
+.vscode/
