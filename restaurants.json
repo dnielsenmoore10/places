@@ -1,226 +1,834 @@
 [
   {
-    "name": "tom's restaurant",
-    "location": "Tom's Restaurant, 782, Washington Avenue, Prospect Heights, Brooklyn, Kings County, New York, 11238, United States",
+    "name": "Central Park Tavern",
+    "location": "327 W 57th St, Columbus Circle, Manhattan",
+    "lat": 40.7674456,
+    "lng": -73.9840489,
+    "ig_url": "https://www.instagram.com/reel/Dgx-XrmBQ1P/",
+    "notes": "A festive tavern near Central Park decked out for the holidays with a working fireplace and cozy vibes."
+  },
+  {
+    "name": "Sammy’s Roumanian Steak House",
+    "location": "112 Stanton St, Lower East Side, Manhattan",
+    "lat": 40.7212581,
+    "lng": -73.9872597,
+    "ig_url": "https://www.instagram.com/reel/DgvCgLCxtli/",
+    "notes": "An old-school, loud, and kitschy Jewish steakhouse offering massive garlic-covered steaks and a party atmosphere."
+  },
+  {
+    "name": "C. Marty's Jerk",
+    "location": "1066 Bergen St, Crown Heights, Brooklyn",
+    "lat": 40.6758731,
+    "lng": -73.9508582,
+    "ig_url": "https://www.instagram.com/reel/DgvRYb_xEVU/",
+    "notes": "A street food spot serving jerk chicken and pork belly right outside an apartment on select days."
+  },
+  {
+    "name": "Tom’s Restaurant",
+    "location": "Prospect Heights, Brooklyn",
     "lat": 40.6744702,
     "lng": -73.9633157,
     "ig_url": "https://www.instagram.com/reel/DgiaM6lvBng/",
-    "notes": "their vintage soda fountain was the cherry on top\n\nalso staff here are mad nice & usually hook ppl up with free coffee & drinks hehe\n\n& u gotta try the sweet potato pancakes from here!!\n\n📍tom's restaurant, prospect heights\n\n#diner #brooklyn #nyc #breakfast #brunch"
+    "notes": "A classic diner featuring a vintage soda fountain and must-try sweet potato pancakes."
   },
   {
-    "name": "Sesilya",
-    "location": "Sesilya, 256, 5th Avenue, Park Slope, Brooklyn, Kings County, New York, 11215, United States",
-    "lat": 40.6750014,
-    "lng": -73.9816295,
-    "ig_url": "https://www.instagram.com/p/DgIz50knx5G/",
-    "notes": "Sesilya @sesilyageorgiangastronomy officially soft-opens tonight on 5th Avenue between Garfield and Carroll. The associated bakery opened next-door last month. I had a chance to stop by and take a few photos, and it's looking great.\n\nSesilya is as Georgian as it gets: the four owners all hail from the country, and they even brought over one of its most acclaimed chefs, Khatuna Salukvadze (pictured), to run the kitchen. The menu is 100% traditional Georgian, with offerings ranging from the classic cheese-filled Adjaruli Khachapuri and traditional appetizers (pictured) to Shkmeruli (roasted chicken in garlic sauce), meat-filled dumplings called Khinkali, Kharcho (beef and rice soup), kebabs, and a variety of dips & sauces. All the breads are baked in a custom-built wood-fired oven.\n\nThe restaurant seats about 60, including 9 at the bar and 22 across two big family-size tables. It's elegantly appointed, with a mural across the front wall tracking Georgia's history as a center of winemaking. Unfortunately, the liquor license is still pending, but once it comes in they'll roll out an extensive list of Georgian wines.\n\n\"Georgian cuisine is getting very popular in New York these days, but to a lot of people it's still very new,\" co-owner David Kitiashvili told me. \"So if we're going to be introducing people to Georgian food, we want them to have a truly authentic experience.\"\n\nWelcome to the neighborhood!"
+    "name": "Lundy’s",
+    "location": "34 Beard St, Red Hook, Brooklyn",
+    "lat": 40.6727742,
+    "lng": -74.0117668,
+    "ig_url": "https://www.instagram.com/p/DgilSewn2wP/",
+    "notes": "A revived historic seafood spot celebrating its 100th anniversary with vintage throwback pricing on classics."
+  },
+  {
+    "name": "Bomberino",
+    "location": "204 6th Ave, Park Slope, Brooklyn",
+    "lat": 40.6756234,
+    "lng": -73.978045,
+    "ig_url": "https://www.instagram.com/p/Dgcv_CYEXCY/",
+    "notes": "An Italian café bringing espresso, focaccia, panini, and wine to a new Park Slope location."
+  },
+  {
+    "name": "Andamiro",
+    "location": "276 5th Ave, Park Slope, Brooklyn",
+    "lat": 40.6744087,
+    "lng": -73.9822421,
+    "ig_url": "https://www.instagram.com/p/DgYPFWYlrfU/",
+    "notes": "A Korean comfort food restaurant built around gukbap and slow-cooked broths."
   },
   {
     "name": "Kings Co Imperial",
-    "location": "Kings County Imperial, 3rd Street, Park Slope, Brooklyn, Kings County, New York, 11215, United States",
+    "location": "Park Slope, Brooklyn",
     "lat": 40.673081,
     "lng": -73.9835854,
     "ig_url": "https://www.instagram.com/p/Dfk2R2HGycZ/",
-    "notes": "Fun new quick lunch option in Park Slope that's also a great deal, at the recently opened 3rd location of @kingscoimperial. Great noodle bowl and plenty of lunch box options, along with the full menu available as well.\n🥢👌🏽👌🏽👌🏽 #kingscoimperial"
+    "notes": "A Chinese restaurant offering great noodle bowls and lunch box options at its third location."
   },
   {
     "name": "El Sabroso",
-    "location": "El Sabroso, 265, West 37th Street, Garment District, Manhattan Community Board 5, Manhattan, New York County, New York, 10018, United States",
-    "lat": 40.7540751,
-    "lng": -73.9916562,
+    "location": "265 W 37th St, Garment District, Manhattan",
+    "lat": 40.7541018,
+    "lng": -73.9917722,
     "ig_url": "https://www.instagram.com/reel/Dfad-3-h4_r/",
-    "notes": "The Last of NYC's Hidden Loading Dock Luncheonettes 🍖🇪🇨\n\nThe terms \"hidden gem\" and \"hole-in-the-wall\" get thrown around a lot. But @elsabrosonyc_ on 37th Street is the actual embodiment of these ideas.\n\nTucked inside a loading dock in Garment District in Manhattan, El Sabroso stands as one of the last \"freight luncheonettes\" still operating in Midtown.\n\nI was lucky enough to speak with Brian Molina, whose father, Antonio Molina, founded the business in 1999. According to Brian, businesses like El Sabroso have existed since the 1940s, when small luncheonettes opened next to freight elevators to cater to the buildings' workers.\n\nEl Sabroso combines the Molinas' Ecuadorian cooking traditions with the pan-Latin flavors found throughout New York City. The restaurant is most famous for its crispy and succulent pernil-or roast pork-which cooks for more than four hours.\n\nWhen I close my eyes and picture the quintessential New York City restaurant, I see something that looks almost identical to El Sabroso-a hardworking family business cranking out delicious food using whatever space they've got.\n\nStop by El Sabroso and let 'em know The Rec Team sent you!\n\n📍El Sabroso\n265 W 37th St, New York, NY 10018\n\n#nycfood #nycrestaurant #ecuadorianfood #newforkcity #latinfood"
+    "notes": "A hidden freight luncheonette tucked inside a loading dock, famous for crispy Ecuadorian roast pork."
   },
   {
     "name": "Voodoo Queen",
-    "location": "Voodoo Queen, 147, 5th Avenue, Park Slope, Brooklyn, Kings County, New York, 11217, United States",
-    "lat": 40.6780328,
-    "lng": -73.9792008,
+    "location": "147 5th Ave, Park Slope, Brooklyn",
+    "lat": 40.6780675,
+    "lng": -73.9791779,
     "ig_url": "https://www.instagram.com/p/DeJoqvBlY9G/",
-    "notes": "FINALLY OPENING TODAY + FIRST LOOK 👀 Voodoo Queen opens today, Tuesday, at 3pm on 5th Ave! 🎺\n\nAfter a long wait, @voodooqueennyc is ready to welcome neighbors at 147 5th Ave, between St Johns Pl & Lincoln Pl - bringing New Orleans flavors, Southern comfort food and cocktails to Park Slope.\n\nI ran into co-owner George Constantinou last night, who confirmed the opening! George and Farid Ali are the founders of Mil Gustos Hospitality Group - the team behind neighborhood favorites all within 1 block of each other: Bogota Latin Bistro, Miti Miti and Medusa the Greek.\n\nThis restaurant has been years in the making, with delays pushing back the opening we first shared in February on our Substack at ParkSlopePulse.com. We're so excited it's finally here 🙌\n\nOn the menu: gumbo, shrimp and grits, cornmeal-crusted catfish, Southern fried chicken, crawfish empanadas, spinach and artichoke dip, smoked ribs and brisket, and fried green tomatoes.\n\nGeorge also shared that he was previously GM of Night of the Cookers in Fort Greene (Southern comfort food and Creole-bistro classics) - a little Brooklyn background behind this new spot.\nAnother fun fact: this location used to be a daycare which George's family once used!\n\nThe back area isn't open just yet, and brunch is planned for down the line.\n\n➡️ Swipe through for a look at the dishes, the menu and a quick video tour!\n\n147 5th Ave, Brooklyn\n(Between St Johns Pl & Lincoln Pl)\nOpening today at 3pm\n\nWho's excited to stop by?\n\n~~~\n\nFollow @parkslopeliving and sign up at ParkSlopePulse.com for more neighborhood openings!\n\n#parkslope"
+    "notes": "A Southern comfort food and New Orleans-inspired spot offering gumbo, po'boys, and cocktails."
   },
   {
-    "name": "Val's",
-    "location": "Val’s Red Hook Diner & Bar, Wolcott Street, Red Hook, Brooklyn, Kings County, New York, 11231, United States",
+    "name": "Shania’s Max Bet",
+    "location": "317 3rd Ave, Gowanus, Brooklyn",
+    "lat": 40.676347,
+    "lng": -73.9867284,
+    "ig_url": "https://www.instagram.com/p/DcRfns5oDWk/",
+    "notes": "A maximalist neighborhood bar with late-night energy, disco balls, and a creative natural wine and cocktail menu."
+  },
+  {
+    "name": "Val’s",
+    "location": "Red Hook, Brooklyn",
     "lat": 40.6771638,
     "lng": -74.0129064,
     "ig_url": "https://www.instagram.com/p/DcOibn9DsEh/",
-    "notes": "Red Hook may have New York City's most coveted burger, great new pizza, a delicious 20-seat restaurant, and a winery on the water, but it doesn't have an everyday diner. And the community needs one. That's all about to change. While out to dinner at Third Time last week and chatting with neighbors at the bar, I learned that Val's, a bar and diner, will open in the old Pitt's space on Van Brunt Street.\n\nThe community diner and co-working space takes its name from the first letters of each of its owners' first names-Victoria Viscusi, Allie Gassaway, and Laine Pelka), and is also a nod to Valentino Pier.\n\nRead more on The Strong Buzz, link in bio.\n\n#redhook\n#diner\n#openingsoon"
+    "notes": "An upcoming community bar and diner taking over an old space on Van Brunt Street."
   },
   {
-    "name": "Mace Bar",
-    "location": "Mace, 35, West 8th Street, Greenwich Village, Manhattan Community Board 2, Manhattan, New York County, New York, 10011, United States",
+    "name": "Sesilya Restaurant & Bar",
+    "location": "256 5th Ave, Park Slope, Brooklyn",
+    "lat": 40.6750535,
+    "lng": -73.9817382,
+    "ig_url": "https://www.instagram.com/p/Db177ESlfEV/",
+    "notes": "A stylish new Georgian restaurant and bar taking over a former restaurant space."
+  },
+  {
+    "name": "Starr Light Pizza",
+    "location": "95 Starr St, Bushwick, Brooklyn",
+    "lat": 40.7023324,
+    "lng": -73.926191,
+    "ig_url": "https://www.instagram.com/reel/DbqaUswOkaY/",
+    "notes": "A neighborhood pizza spot serving Brooklyn apartment-style pies."
+  },
+  {
+    "name": "Mace",
+    "location": "Greenwich Village, Manhattan",
     "lat": 40.7330903,
     "lng": -73.9980848,
     "ig_url": "https://www.instagram.com/reel/Dbolj-qh63r/",
-    "notes": "This Greenwich Village bar has been world-renowned for over a decade, and after trying their cocktails, we can see why 🥃🔥 @nico2soto and the bartenders at @macebarnyc @ckhospitalitygroup are hustlin' by making some next-level drinks AND shaking things up every few months new a brand new menu.\n\nSave this for your next Happy Hour!\n\n#mysecretnyc #foodanddrink"
+    "notes": "A world-renowned cocktail bar famous for its innovative, spice-forward drink menus."
   },
   {
-    "name": "VATO",
-    "location": "Vato, 226, 7th Avenue, Park Slope, Brooklyn, Kings County, New York, 11215, United States",
-    "lat": 40.6702295,
-    "lng": -73.9790008,
-    "ig_url": "https://www.instagram.com/p/DbbzS89Ha3b/",
-    "notes": "LOW AND SLOW AT VATO.\n\nNothing like a Sunday cookout with the homies.\n\nStarting this Sunday, We're serving up authentic Texas-style BBQ plates straight from the border.\n\n⏰ 12pm-sold out. See You Sunday 🔥"
-  },
-  {
-    "name": "BK Hand Pulled Noodles",
-    "location": "BK Hand Pulled Noodles, 238, Flatbush Avenue, Brooklyn, Kings County, New York, 11217, United States",
-    "lat": 40.680309,
-    "lng": -73.974974,
-    "ig_url": "https://www.instagram.com/p/Dbd6q1TCQ_a/",
-    "notes": "A new restaurant called BK Hand Pulled Noodles is in the works at 238 Flatbush Avenue between 6th and Bergen, in the former longtime home of Sugarcane.\n\nAccording to their website, they'll be making authentic Lanzhou-style hand-pulled noodles fresh daily and serving them in beef noodle soup or stir-fried with a variety of meats. Appetizers will include soup dumplings, braised pork sandwiches, scallion pancakes, grilled lamb skewers, and crispy cumin chicken wings.\n\nWith beloved local chain Xi'an Famous Foods still slated to open a location just a block away near Dean St., this is shaping up to be quite a stretch for hand-pulled noodles!"
-  },
-  {
-    "name": "Drums & Flats",
-    "location": "Drums and Flats, 5th Avenue, Park Slope, Brooklyn, Kings County, New York, 11217, United States",
-    "lat": 40.6813372,
-    "lng": -73.9772815,
-    "ig_url": "https://www.instagram.com/p/DWpHumNj3EL/",
-    "notes": "Signage is up at Drums & Flats @drumsandflatsbk, the new restaurant and bar that's coming to 5th Avenue between Bergen and St. Marks, in the former longtime home of Alchemy.\n\nFrom the same owners as Uncle Barry's next door, it's going to have a wing-centric menu (as the name implies) with wings in a variety of flavors and heat levels, along with burgers, sandwiches, salads, and plenty to drink. Looks like it should be opening pretty soon!\n(📸: @drumsandflatsbk)"
+    "name": "Shania’s Max Bet",
+    "location": "317 Third Ave, Gowanus, Brooklyn",
+    "lat": 40.676347,
+    "lng": -73.9867284,
+    "ig_url": "https://www.instagram.com/p/DbeZh5FgU2B/",
+    "notes": "A vibrant new neighborhood bar taking over the former Dirty Precious space."
   },
   {
     "name": "Vato",
     "location": "Vato, 226, 7th Avenue, Park Slope, Brooklyn, Kings County, New York, 11215, United States",
     "lat": 40.6702295,
     "lng": -73.9790008,
+    "ig_url": "https://www.instagram.com/p/DbbzS89Ha3b/",
+    "notes": "A pop-up or spot hosting authentic Texas-style BBQ plates for Sunday cookouts."
+  },
+  {
+    "name": "BK Hand Pulled Noodles",
+    "location": "238 Flatbush Ave, Prospect Heights, Brooklyn",
+    "lat": 40.6802847,
+    "lng": -73.9750514,
+    "ig_url": "https://www.instagram.com/p/Dbd6q1TCQ_a/",
+    "notes": "A restaurant preparing fresh Lanzhou-style hand-pulled noodles and traditional Chinese appetizers."
+  },
+  {
+    "name": "Kings Co Imperial",
+    "location": "357 3rd St, Park Slope, Brooklyn",
+    "lat": 40.6731583,
+    "lng": -73.9835152,
+    "ig_url": "https://www.instagram.com/p/DbTdzbDlnBV/",
+    "notes": "A Chinese restaurant outpost offering handmade dumplings, wok dishes, and craft cocktails in a stylish setting."
+  },
+  {
+    "name": "Morgan’s Brooklyn Barbecue",
+    "location": "267 Flatbush Ave, Park Slope, Brooklyn",
+    "lat": 40.6798791,
+    "lng": -73.9741991,
+    "ig_url": "https://www.instagram.com/p/DbA7iurlWZN/",
+    "notes": "A popular BBQ joint offering smoked meats, platters, and frozen cocktails for Restaurant Week."
+  },
+  {
+    "name": "390 Social",
+    "location": "390 5th Ave, Park Slope, Brooklyn",
+    "lat": 40.6708757,
+    "lng": -73.9851411,
+    "ig_url": "https://www.instagram.com/p/DbQQwctFQX2/",
+    "notes": "A neighborhood spot combining Ecuadorian flavors with craft cocktails and playful comfort food."
+  },
+  {
+    "name": "Mash Inn Beer Counter",
+    "location": "1215 8th Ave, Park Slope, Brooklyn",
+    "lat": 40.6633789,
+    "lng": -73.9809964,
+    "ig_url": "https://www.instagram.com/p/DasS2KsFXBY/",
+    "notes": "A cozy neighborhood beer bar transformed from an old laundromat, offering a curated tap list and good records."
+  },
+  {
+    "name": "Trudie’s Tavern",
+    "location": "524 Court St, Carroll Gardens, Brooklyn",
+    "lat": 40.6759733,
+    "lng": -73.999141,
+    "ig_url": "https://www.instagram.com/p/DZ_KvDYDVwI/",
+    "notes": "A classic New York tavern and American supper club offering rotisserie chicken, raw bar items, and classic cocktails."
+  },
+  {
+    "name": "Kiosko 787",
+    "location": "488 Carroll St, Park Slope, Brooklyn",
+    "lat": 40.6768592,
+    "lng": -73.9861125,
+    "ig_url": "https://www.instagram.com/p/DZCmXk-lYxn/",
+    "notes": "A Puerto Rican comfort food spot serving authentic island dishes like mofongo, empanadas, and bistec encebollado."
+  },
+  {
+    "name": "Kings Co Imperial",
+    "location": "357 3rd St, Park Slope, Brooklyn",
+    "lat": 40.6731583,
+    "lng": -73.9835152,
+    "ig_url": "https://www.instagram.com/p/DXW9q09FdZ0/",
+    "notes": "A Chinese-American restaurant bringing traditional wok techniques and handmade dumplings to Park Slope."
+  },
+  {
+    "name": "Drums & Flats",
+    "location": "Park Slope, Brooklyn",
+    "lat": 40.6813372,
+    "lng": -73.9772815,
+    "ig_url": "https://www.instagram.com/p/DWpHumNj3EL/",
+    "notes": "A wing-centric restaurant and bar offering various flavors of chicken wings, burgers, and drinks."
+  },
+  {
+    "name": "Double Chicken Please",
+    "location": "Lower East Side, Manhattan",
+    "lat": 40.7195842,
+    "lng": -73.9904912,
+    "ig_url": "https://www.instagram.com/reel/DSgAwiBEu5m/",
+    "notes": "A world-famous cocktail bar known for its inventive, design-driven drinks and must-visit status in NYC."
+  },
+  {
+    "name": "Vato",
+    "location": "Park Slope, Brooklyn",
+    "lat": 40.6702295,
+    "lng": -73.9790008,
     "ig_url": "https://www.instagram.com/p/DRUrPDpEQoI/",
-    "notes": "Vato @vato.nyc opened for business yesterday morning on 7th Ave between 3rd and 4th Streets, and if you're planning on checking it out, I've got two words of advice: Go early, and plan to wait in line for its lineup of Mexican pastries and Northern Mexican-style burritos on homemade sourdough flour tortillas (this was the view at 9:30 this morning). Even though they're technically open until 3 Thursday-Monday, they were completely sold out by 1:30 yesterday. Haven't seen anything like this in the neighborhood in a while!"
+    "notes": "A popular new spot known for Mexican pastries and Northern Mexican-style burritos on homemade sourdough flour tortillas."
+  },
+  {
+    "name": "Mr. Nancy’s",
+    "location": "7-02 Seneca Ave, Ridgewood, Queens",
+    "lat": 40.7005872,
+    "lng": -73.9039271,
+    "ig_url": "https://www.instagram.com/reel/DRNJiIPDbsU/",
+    "notes": "A welcoming neighborhood hangout offering great drinks, chili dogs, and lively events like karaoke and comedy nights."
+  },
+  {
+    "name": "Los Burritos Juárez",
+    "location": "Fort Greene, Brooklyn",
+    "lat": 40.6931052,
+    "lng": -73.9720959,
+    "ig_url": "https://www.instagram.com/p/DQ7wFESAbUc/",
+    "notes": "A small storefront known for its long, slim, Juárez-style burritos with incredible homemade flour tortillas."
+  },
+  {
+    "name": "Fraunces Tavern",
+    "location": "54 Pearl St, Financial District, Manhattan",
+    "lat": 40.7033938,
+    "lng": -74.0113353,
+    "ig_url": "https://www.instagram.com/reel/DQP4nWEjoGG/",
+    "notes": "NYC's oldest bar operating since 1762, great for grabbing a pint and experiencing history."
+  },
+  {
+    "name": "1of1 Sandwich",
+    "location": "82 Fifth Avenue, Park Slope, Brooklyn",
+    "lat": 40.651623,
+    "lng": -74.0017532,
+    "ig_url": "https://www.instagram.com/p/DPesXI9kQL0/",
+    "notes": "A late-night sandwich shop by Chef Josh Applebaum serving classic comfort bites."
+  },
+  {
+    "name": "Cafe Lily",
+    "location": "42 Avenue O, Gravesend, Brooklyn",
+    "lat": 40.6101349,
+    "lng": -73.9835843,
+    "ig_url": "https://www.instagram.com/reel/DNRMzWuREIs/",
+    "notes": "A unique restaurant serving homestyle dishes in a cozy neighborhood setting."
+  },
+  {
+    "name": "Smith's Tavern",
+    "location": "Park Slope, Brooklyn",
+    "lat": 40.6694826,
+    "lng": -73.9862602,
+    "ig_url": "https://www.instagram.com/p/DN82lMOD3uT/",
+    "notes": "The oldest neighborhood bar in Park Slope, operating since 1931 with a classic faux-stone interior."
+  },
+  {
+    "name": "Raoul's",
+    "location": "180 Prince St, SoHo, Manhattan",
+    "lat": 40.7261362,
+    "lng": -74.0021675,
+    "ig_url": "https://www.instagram.com/reel/DNy-qEs4jwt/",
+    "notes": "An iconic, long-standing French restaurant that has been a staple of NYC's dining scene for 50 years."
+  },
+  {
+    "name": "Fu Zhou Wei Zhong Wei Jia Xiang Feng Wei",
+    "location": "East Broadway, Chinatown, Manhattan",
+    "lat": 40.7135675,
+    "lng": -73.9961048,
+    "ig_url": "https://www.instagram.com/reel/DNT-Sv2S5TA/",
+    "notes": "The last remaining restaurant in the East Broadway Mall, serving fresh daily baos and juicy dumplings."
+  },
+  {
+    "name": "Bong",
+    "location": "Crown Heights, Brooklyn",
+    "lat": 40.6727061,
+    "lng": -73.9548016,
+    "ig_url": "https://www.instagram.com/p/DNl3E7rRpb3/",
+    "notes": "An intimate Cambodian restaurant by chef Chakriya Un offering thrilling, hard-to-reserve homestyle plates."
+  },
+  {
+    "name": "Pasquale Jones",
+    "location": "187 Mulberry St, NoLIta, Manhattan",
+    "lat": 40.7210069,
+    "lng": -73.9967529,
+    "ig_url": "https://www.instagram.com/reel/DM_B0SOu85x/",
+    "notes": "A lively Little Italy spot known for wood-fired pizzas and an incredible wine list."
+  },
+  {
+    "name": "Jimmy’s Corner",
+    "location": "West 44th Street, Midtown, Manhattan",
+    "lat": 40.7555716,
+    "lng": -73.9818121,
+    "ig_url": "https://www.instagram.com/p/DM3F55Gsl3E/",
+    "notes": "A legendary, boxing-themed hidden gem dive bar steps away from Times Square."
+  },
+  {
+    "name": "Rudar Club New York",
+    "location": "34-01 45th Street, Astoria, Queens",
+    "lat": 40.7546369,
+    "lng": -73.9168525,
+    "ig_url": "https://www.instagram.com/reel/DMNo24Mu6Gs/",
+    "notes": "A hidden, public-friendly club serving authentic homestyle Croatian food."
   },
   {
     "name": "Dolores",
-    "location": "Dolores, 397, Tompkins Avenue, Bedford-Stuyvesant, Brooklyn, Kings County, New York, 11221, United States",
+    "location": "397 Tompkins Avenue, Bedford-Stuyvesant, Brooklyn",
     "lat": 40.6838525,
     "lng": -73.9438589,
     "ig_url": "https://www.instagram.com/p/DMGaaxmy9go/",
-    "notes": "Mexico City meets Bed-Stuy at @dolores.bk, the newest cantina on Tompkins that'll make you eat and drink and laugh and linger (and maybe even play some dominoes). ⁠\n⁠\n\"Dolores is not a taqueria,\" said co-owner Emir Dupeyron. \"We have a few tacos on the menu, but mostly it's botana, which means 'food of the day,' small bites to entertain your palate while drinking and having fun with your friends.\"⁠\n⁠\n\"I'd call the cochinita pibil turix one of my favorite dishes of the year,\" shared @scoboco. Get more menu highlights at our LINK IN BIO. 🔗⁠\n⁠\n📍 397 Tompkins Avenue⁠\n⁠\n✍️ + 📸 Scott Lynch⁠\n⁠\n#brooklynbites #brooklyneats #bedstuy #cantina #cdmx #dolores #nyceats #nycfoodie"
+    "notes": "A vibrant cantina serving Mexican botanas and small bites designed for lingering and sharing."
+  },
+  {
+    "name": "Lucky Charlie",
+    "location": "254 Irving Ave, Bushwick, Brooklyn",
+    "lat": 40.6998567,
+    "lng": -73.9162681,
+    "ig_url": "https://www.instagram.com/reel/DL8gExCs3XH/",
+    "notes": "A coal-oven pizzeria by pizza legend Nino Coniglio celebrating old-school New York style."
   },
   {
     "name": "Brennan & Carr",
-    "location": "Brennan & Carr, 3432, Nostrand Avenue, Brooklyn, Kings County, New York, 11229, United States",
+    "location": "3432 Nostrand Ave, Marine Park, Brooklyn",
     "lat": 40.6002605,
     "lng": -73.9420963,
     "ig_url": "https://www.instagram.com/reel/DMbLwp-S_nI/",
-    "notes": "They've been serving beef since '38. Richie's been serving them there since '87.\n\n📍 Brennan & Carr\n3432 Nostrand Ave, Brooklyn, NY 11229\n\nFollow for more stories about people and food. 🙏🏻\n\n#raybanmetapartner @raybanmeta"
+    "notes": "A historic fixture serving classic roast beef sandwiches since 1938."
   },
   {
-    "name": "Margon Restaurant",
-    "location": "Margon Restaurant, 136, West 46th Street, Times Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10112, United States",
+    "name": "Brancaccio’s Food Shop",
+    "location": "Windsor Terrace, Brooklyn",
+    "lat": 40.6484948,
+    "lng": -73.9787804,
+    "ig_url": "https://www.instagram.com/reel/DMYtNA2OKYd/",
+    "notes": "A neighborhood food shop celebrated for serving one of the best breakfast sandwiches in NYC."
+  },
+  {
+    "name": "L'Industrie Pizzeria",
+    "location": "104 Christopher St, West Village, Manhattan",
+    "lat": 40.7332102,
+    "lng": -74.004952,
+    "ig_url": "https://www.instagram.com/reel/DKvKvBwOG4b/",
+    "notes": "A popular pizza spot known for creative slices like burrata pizza paired with frozen Aperol spritzes."
+  },
+  {
+    "name": "Deli Boyz",
+    "location": "2275 Adam Clayton Powell Jr Blvd, Harlem, Manhattan",
+    "lat": 40.8144245,
+    "lng": -73.9440217,
+    "ig_url": "https://www.instagram.com/reel/DJwfMW1R1B-/",
+    "notes": "A fantastic spot in Harlem specializing in delicious West African food."
+  },
+  {
+    "name": "Margon",
+    "location": "Times Square, Manhattan",
     "lat": 40.7579702,
     "lng": -73.9838946,
     "ig_url": "https://www.instagram.com/reel/DIl8dDJOg-H/",
-    "notes": "Times Square Hidden Gem! @margonrestaurantnyc\n.\n.\n.\n#newyork #nyc #explorenyc #visitnyc #nybucketlist #nycfood"
+    "notes": "A beloved hidden gem restaurant tucked away near Times Square."
+  },
+  {
+    "name": "F&B",
+    "location": "Samuel F. B. Morse, Terrace Drive, Manhattan, New York County, New York, 10065, United States",
+    "lat": 40.7724831,
+    "lng": -73.967435,
+    "ig_url": "https://www.instagram.com/reel/DGwXReeJg7L/",
+    "notes": "A viral speakeasy offering an imaginative 14-course omakase paired with artfully crafted cocktails."
   },
   {
     "name": "Tanoreen",
-    "location": "Tanoreen, 7523, 3rd Avenue, Bay Ridge, Brooklyn, Kings County, New York, 11209, United States",
+    "location": "Bay Ridge, Brooklyn",
     "lat": 40.6308149,
     "lng": -74.0278883,
     "ig_url": "https://www.instagram.com/reel/DJNCRKAxihV/",
-    "notes": "EPISODE 4: BAY RIDGE. The staff at @tanoreen was so kind to us ❤️\n\nWhat area am I exploring next?\n\n#nyc #brooklyn #arab #foodie #mta #restaurant"
+    "notes": "A renowned Middle Eastern restaurant known for its welcoming staff and incredible food."
+  },
+  {
+    "name": "Spring Lounge",
+    "location": "SoHo, Manhattan",
+    "lat": 40.7219227,
+    "lng": -73.9964156,
+    "ig_url": "https://www.instagram.com/reel/DH_q_F_xhdn/",
+    "notes": "An iconic and beloved neighborhood bar."
+  },
+  {
+    "name": "Filthy Diamond",
+    "location": "679 Knickerbocker Ave, Bushwick, Brooklyn",
+    "lat": 40.6949451,
+    "lng": -73.9112162,
+    "ig_url": "https://www.instagram.com/reel/DH2AdWjPoZY/",
+    "notes": "A Black female-owned bar hosting chess clubs with live jazz, coloring and cocktails, and happy hours."
+  },
+  {
+    "name": "Asian Jewels Seafood Restaurant",
+    "location": "Flushing, Queens",
+    "lat": 40.759185,
+    "lng": -73.8333216,
+    "ig_url": "https://www.instagram.com/reel/DIhx7dYtZPl/",
+    "notes": "A solid recommendation for Chinese dining and dim sum in Flushing."
+  },
+  {
+    "name": "Buba",
+    "location": "193 Bleecker Street, Greenwich Village, Manhattan",
+    "lat": 40.7293159,
+    "lng": -74.0012968,
+    "ig_url": "https://www.instagram.com/reel/DIRI0qBRYNt/",
+    "notes": "A popular new spot offering four varieties of fast-selling burekas served with jammy eggs and fixings."
+  },
+  {
+    "name": "Chongqing Lao Zao",
+    "location": "3704 Prince Street, Flushing, Queens",
+    "lat": 40.7606902,
+    "lng": -73.8330185,
+    "ig_url": "https://www.instagram.com/reel/DIHAD_pu63h/",
+    "notes": "A Chinese village-themed restaurant in Flushing specializing in hot pot."
+  },
+  {
+    "name": "Parva Bakeshop",
+    "location": "8201 Northern Blvd, Jackson Heights, Queens",
+    "lat": 40.7525945,
+    "lng": -73.923612,
+    "ig_url": "https://www.instagram.com/reel/DHdkyauurUm/",
+    "notes": "A local bakeshop famous for its unbelievable Dulce de Leche cinnamon rolls."
+  },
+  {
+    "name": "Bar Revival",
+    "location": "161 Ludlow St, Lower East Side, Manhattan",
+    "lat": 40.721455,
+    "lng": -73.987902,
+    "ig_url": "https://www.instagram.com/reel/DHo4AD6xMZn/",
+    "notes": "A Lower East Side bar offering a great $7 happy hour."
+  },
+  {
+    "name": "Bateman’s",
+    "location": "308 E 6th Street, East Village, Manhattan",
+    "lat": 40.7269994,
+    "lng": -73.9880618,
+    "ig_url": "https://www.instagram.com/p/DHW07HuRyAh/",
+    "notes": "A chic, cozy East Village cocktail bar blending upscale drinks with a laid-back, intimate vibe."
+  },
+  {
+    "name": "IBN Hamido Seafood",
+    "location": "3129 Ditmars Blvd, Astoria, Queens",
+    "lat": 40.762746,
+    "lng": -73.8616447,
+    "ig_url": "https://www.instagram.com/reel/DHCy_VItxAs/",
+    "notes": "A seafood spot in Astoria great for salads, babaghanoush, and fresh seafood plates."
+  },
+  {
+    "name": "Taqueria Mercadito",
+    "location": "84-02 Roosevelt Ave, Jackson Heights, Queens",
+    "lat": 40.7475902,
+    "lng": -73.8818075,
+    "ig_url": "https://www.instagram.com/reel/DGogQfDygwA/",
+    "notes": "A Jackson Heights taqueria bringing world-famous Michelin-star style tacos to Queens."
+  },
+  {
+    "name": "R40",
+    "location": "47-16 Vernon Blvd, Long Island City, Queens",
+    "lat": 40.7450269,
+    "lng": -73.9535967,
+    "ig_url": "https://www.instagram.com/reel/DGwZHGmMaYy/",
+    "notes": "An Argentine restaurant in Long Island City featuring live-fire cooking on a custom grill."
+  },
+  {
+    "name": "Hen House",
+    "location": "120 1st Ave, East Village, Manhattan",
+    "lat": 40.7270447,
+    "lng": -73.9854836,
+    "ig_url": "https://www.instagram.com/reel/DFdsaVBSuti/",
+    "notes": "An East Village eatery known for creative, flavorful collaborations and fusion brunch specials."
+  },
+  {
+    "name": "Pitt’s",
+    "location": "347 Van Brunt St, Red Hook, Brooklyn",
+    "lat": 40.6771045,
+    "lng": -74.0128205,
+    "ig_url": "https://www.instagram.com/p/DE7NUNVxYy2/",
+    "notes": "A cozy Red Hook bistro serving Southern-influenced French bistro fare and playful cocktails."
+  },
+  {
+    "name": "East Broadway Mall Basement Food Stall",
+    "location": "88 East Broadway, Chinatown, Manhattan",
+    "lat": 40.714009,
+    "lng": -73.994395,
+    "ig_url": "https://www.instagram.com/reel/DBTusRBRn4Y/",
+    "notes": "A cash-only underground food spot in Chinatown serving authentic Chinese dishes for $5."
   },
   {
     "name": "Noodle Village",
-    "location": "Noodle Village, 15, Mott Street, Five Points, Manhattan Community Board 3, Manhattan, New York County, New York, 10013, United States",
+    "location": "Chinatown, Manhattan",
     "lat": 40.7141756,
     "lng": -73.9988776,
     "ig_url": "https://www.instagram.com/reel/DBW06HDyTI5/",
-    "notes": "Have been craving Cantonese food since coming back to NYC, so I had to get some from Noodle Village! Highly recommend.\nI give this meal a 8.5/10\n#chinesefood #chinese #languagelearning #languages #food #nyc"
+    "notes": "A highly recommended spot for authentic Cantonese noodle dishes."
+  },
+  {
+    "name": "Joe’s of Avenue U",
+    "location": "Gravesend, Brooklyn",
+    "lat": 40.597054,
+    "lng": -73.9736675,
+    "ig_url": "https://www.instagram.com/reel/DDvGgjLJ2cw/",
+    "notes": "A classic Italian-American neighborhood institution in Brooklyn."
   },
   {
     "name": "Notable Astoria",
-    "location": "Notable, 30th Avenue, Astoria, Queens, Queens County, New York, 11102, United States",
+    "location": "Astoria, Queens",
     "lat": 40.7685213,
     "lng": -73.9245501,
     "ig_url": "https://www.instagram.com/reel/DD2C2DaRYf9/",
-    "notes": "So I went to this place @notable_astoria on 30th Ave in Astoria! #notableastoria #jamaicanfood #jamaica #newforkcity #eeeeeats #foodphotography"
+    "notes": "A Jamaican restaurant located on 30th Ave in Astoria."
+  },
+  {
+    "name": "Mary O’s Irish Soda Bread Shop",
+    "location": "93 1/2 E 7th Street, East Village, Manhattan",
+    "lat": 40.7268909,
+    "lng": -73.9852844,
+    "ig_url": "https://www.instagram.com/reel/DELhBAGRNTN/",
+    "notes": "An East Village bakery known for incredible Irish soda bread scones."
+  },
+  {
+    "name": "Craft",
+    "location": "Flatiron, Manhattan",
+    "lat": 40.7381171,
+    "lng": -73.9886874,
+    "ig_url": "https://www.instagram.com/reel/DDGBctAOdvs/",
+    "notes": "Celebrated chef Jacques Pépin’s favorite New York restaurant featured in the Industry Interviews series."
   },
   {
     "name": "Red Hook Tavern",
-    "location": "Red Hook Tavern, 329, Van Brunt Street, Red Hook, Brooklyn, Kings County, New York, 11231, United States",
+    "location": "Red Hook, Brooklyn",
     "lat": 40.6778746,
     "lng": -74.0120875,
     "ig_url": "https://www.instagram.com/reel/DA5ZICvI5Bx/",
-    "notes": "WISHING @redhooktavernbk was in London. Epic place, a masterful burger, flavours in another league, Billy is a boss. Can't wait to go back."
+    "notes": "A neighborhood tavern in Red Hook famous for its masterful burgers and incredible flavors."
+  },
+  {
+    "name": "Lou Yau Kee",
+    "location": "124 E 14th St, Union Square, Manhattan",
+    "lat": 40.7336511,
+    "lng": -73.9887397,
+    "ig_url": "https://www.instagram.com/reel/DBqdk2LvL8a/",
+    "notes": "A food stall inside Urban Space serving famous Chatterbox-style Singaporean chicken rice."
   },
   {
     "name": "Margon Restaurant",
-    "location": "Margon Restaurant, 136, West 46th Street, Times Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10112, United States",
+    "location": "Midtown, Manhattan",
     "lat": 40.7579702,
     "lng": -73.9838946,
     "ig_url": "https://www.instagram.com/reel/DBKi1wTvUh1/",
-    "notes": "YOU GOTTA TRY THIS- Cuban dipped in oxtail gravy from @margonrestaurantnyc\n\n🎥 @_ianbecker"
+    "notes": "A beloved Midtown lunch spot famous for Cuban sandwiches dipped in oxtail gravy."
+  },
+  {
+    "name": "Salt & Straw",
+    "location": "Manhattan",
+    "lat": 40.7820354,
+    "lng": -73.9794104,
+    "ig_url": "https://www.instagram.com/reel/DBZYdQIRkex/",
+    "notes": "An ice cream shop newly opened in NYC featuring local Jewish flavor collaborations like chocolate babka."
+  },
+  {
+    "name": "Ho Foods",
+    "location": "110 E 7th St, East Village, Manhattan",
+    "lat": 40.7263498,
+    "lng": -73.9847644,
+    "ig_url": "https://www.instagram.com/reel/DArm0j5NYMg/",
+    "notes": "A small Taiwanese restaurant in the East Village serving Taiwanese breakfast, soy milk, and beef noodle soup."
+  },
+  {
+    "name": "Smacking Burger",
+    "location": "51-63 8th Ave, West Village, Manhattan",
+    "lat": 40.7443279,
+    "lng": -73.9991914,
+    "ig_url": "https://www.instagram.com/reel/C-F9Wr4J8Jj/",
+    "notes": "A popular smash burger joint uniquely located inside a Manhattan gas station."
+  },
+  {
+    "name": "Brown Bag Sandwich Co.",
+    "location": "Greenwich Village, Manhattan",
+    "lat": 40.7254518,
+    "lng": -74.0021473,
+    "ig_url": "https://www.instagram.com/reel/DAdplItPdcC/",
+    "notes": "A sandwich shop located on Thompson Street."
+  },
+  {
+    "name": "Marc 179",
+    "location": "TriBeCa, Manhattan",
+    "lat": 40.7165182,
+    "lng": -74.0095131,
+    "ig_url": "https://www.instagram.com/reel/C_rFNskOxqQ/",
+    "notes": "Chef Marc Murphy's TriBeCa spot offering a 4-course curated menu three days a month."
+  },
+  {
+    "name": "Brennan & Carr",
+    "location": "Marine Park, Brooklyn",
+    "lat": 40.6002605,
+    "lng": -73.9420963,
+    "ig_url": "https://www.instagram.com/reel/C8uy9X0v0ER/",
+    "notes": "A classic local spot recommended for a must-try roast beef sandwich."
   },
   {
     "name": "Thai Diner",
-    "location": "Thai Diner, 186, Mott Street, Chinatown, Manhattan Community Board 2, Manhattan, New York County, New York, 10012, United States",
+    "location": "186 Mott St, Nolita, Manhattan",
     "lat": 40.7207443,
     "lng": -73.9957016,
     "ig_url": "https://www.instagram.com/reel/C-0upzaNOhs/",
-    "notes": "Where The Industry Eats - @thaidiner a favorite of @suzycupps from Lola's 👌\n\nHaving both worked in the hospitality industry for most of our lives, we know there's no better way to find out where to eat than from chefs, servers, bartenders and restauranteurs, so we started this series to highlight the places they'd recommend.\n\n🍽️ Thai diner egg sandwich, Khao soi & the coconut sundae!\n\n📍 Thai Diner, 186 Mott St, NY"
+    "notes": "An industry favorite restaurant known for dishes like the Thai diner egg sandwich and khao soi."
+  },
+  {
+    "name": "Uma’s",
+    "location": "92-07 Rockaway Beach Blvd, Far Rockaway, Queens",
+    "lat": 40.5861783,
+    "lng": -73.8156393,
+    "ig_url": "https://www.instagram.com/reel/C-Bb-E3utOH/",
+    "notes": "A unique spot by the beach in the Rockaways serving Uzbek food."
   },
   {
     "name": "Vallata",
-    "location": "Vallata, East 19th Street, Union Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10010, United States",
+    "location": "Union Square, Manhattan",
     "lat": 40.738039,
     "lng": -73.9886026,
     "ig_url": "https://www.instagram.com/reel/C9qRXbuOK4P/",
-    "notes": "If you have never tried the food from @winsonbakery you haven't LIVED. Check out their new pop up at 📍Vallata in Union Square wed-sun from 9-2pm 🔥\n\n#mysecretnyc #foodanddrink"
+    "notes": "Hosting a popular bakery pop-up featuring items from Winson Bakery."
+  },
+  {
+    "name": "Paloma Coffee & Bakery",
+    "location": "Paloma Coffee & Bakery, 772, Manhattan Avenue, Greenpoint, Brooklyn, Kings County, New York, 11222, United States",
+    "lat": 40.7272447,
+    "lng": -73.9526078,
+    "ig_url": "https://www.instagram.com/reel/C9UtNtFyGf8/",
+    "notes": "A cafe famous for its pastrami-stuffed Reuben croissant."
   },
   {
     "name": "Conwell Coffee Hall",
-    "location": "Conwell Coffee Hall, 6, Hanover Street, Financial District, Manhattan Community Board 1, Manhattan, New York County, New York, 10005, United States",
+    "location": "6 Hanover St, Financial District, Manhattan",
     "lat": 40.7054382,
     "lng": -74.0091433,
     "ig_url": "https://www.instagram.com/reel/C8mjf3wqt58/",
-    "notes": "Conwell Coffee Hall is a coffee shop, eatery, and gathering spot in the legendary Life And Trust Bank, serving some of the city's finest coffee and freshest fare. 6 Hanover Street, NY. Mural by @ericdiehlpaintings\n\n#praxis #praxiscenter #art #artworld #problemsintheartworld #artist #artists #arttips #artproblems #artworlddemysticfied #brainard #brainardcarey #tricks #trending #nowtrending #carey #praxiscenterforlearning"
+    "notes": "A coffee shop and eatery located inside the historic Life And Trust Bank building."
+  },
+  {
+    "name": "Levain Bakery",
+    "location": "9-20 35th Ave, Astoria, Queens",
+    "lat": 40.7630774,
+    "lng": -73.9399314,
+    "ig_url": "https://www.instagram.com/reel/C6eZD5SuIsa/",
+    "notes": "An Astoria factory location offering cookie pickups through a unique window."
   },
   {
     "name": "Unoriginal Noodles",
-    "location": "Unoriginal Noodles, 687, 6th Avenue, Sunset Park, Brooklyn, Kings County, New York, 11215, United States",
+    "location": "687 6th Ave, Park Slope, Brooklyn",
     "lat": 40.6605815,
     "lng": -73.9902928,
     "ig_url": "https://www.instagram.com/p/C9CosWOOxIX/",
-    "notes": "Welcome, Unoriginal Noodles (@unoriginalnoodles ) to Park Slope - opening on July 17! 🎉\n\nMalcolm, chef/owner, named his restaurant Unoriginal Noodles as he wanted to create dishes that are simple (not re-invent the wheel) and done really well - he believes everyone comes back to home foods, and a good bowl noodles is the kind of food that he loves to eat. He was a butcher most recently at the Meat Hook but prior to that was a chef all over the city including Altro Paradiso, Mercer Kitchen, Mesa Grill NYC.\n\nSwipe to see some of these delicious Pan Asian influenced dishes along with friendly faces - Malcolm and Jade (social media manager):\n• Seafood ramen: a gorgeous yellow saffron yuzu seafood broth with salmon, and bamboo shoot (beautiful umami-rich flavor and fermented in-house)\n• Mochi tofu: my favorite dish (so fun to eat!)\n• Very tasty Karaage Chicken with yummy pickles made in-house\n• Sweet & Spicy (delicously sticky) Duck Wings\n• Ube sweet potato creme brulee with candied ginger & blueberries\n\nBeer, wine, cocktails are also available!\n\nYou can visit @unoriginalnoodles from July 17 at:\n687 6th Ave, Brooklyn\n(Between 19th & 20th St)\n.\n.\n.\n.\n.\n.\n.\n#noodles #brooklyn #parkslope #parkslopebrooklyn #parkslopeliving #gowanus #windsorterrace #prospectheights #eaterny #nyceats #infatuation #brooklyneats #eeeeeats"
-  },
-  {
-    "name": "Abuqir",
-    "location": "AbuQir Seafood, 24-19, Steinway Street, Queens, Queens County, New York, 11103, United States",
-    "lat": 40.7684749,
-    "lng": -73.9110614,
-    "ig_url": "https://www.instagram.com/reel/C6ZNKiWOlo1/",
-    "notes": "@kareem took us for a taste of his childhood at @abuqir in Queens.\nKAREEM'S ORDER - Sumac Meshwi, Red Snapper, Grilled Jumbo Shrimp, Grilled Scallop, Eggplants Tomato Sauce, Baba Ghanoush.\na show by @blackbird_xyz and @itsgymnasium\n#nyc #newyork #nycrestaurants #nycfood #seafood #queens #nycfoodspots #food #restaurants"
+    "notes": "A Pan-Asian noodle shop in Park Slope serving simple, well-crafted noodle dishes and small plates."
   },
   {
     "name": "Conwell Coffee Hall",
-    "location": "Conwell Coffee Hall, 6, Hanover Street, Financial District, Manhattan Community Board 1, Manhattan, New York County, New York, 10005, United States",
+    "location": "Financial District, Manhattan",
+    "lat": 40.7054382,
+    "lng": -74.0091433,
+    "ig_url": "https://www.instagram.com/reel/C6oS0X3OqzX/",
+    "notes": "A hidden coffee shop located inside a historic bank."
+  },
+  {
+    "name": "Abuqir Seafood Restaurant",
+    "location": "Astoria, Queens",
+    "lat": 40.7684749,
+    "lng": -73.9110614,
+    "ig_url": "https://www.instagram.com/reel/C6ZNKiWOlo1/",
+    "notes": "A Queens seafood spot known for grilled fish, shrimp, scallops, and flavorful mezze."
+  },
+  {
+    "name": "Conwell Coffee Hall",
+    "location": "6 Hanover St, Financial District, Manhattan",
     "lat": 40.7054382,
     "lng": -74.0091433,
     "ig_url": "https://www.instagram.com/reel/C7XF3kCpwFa/",
-    "notes": "Discover the hidden history of NYC with your next cup of coffee ☕️ ✨\n\n💎 Housed in a historic building, this nyc cafe offers not just exceptional coffee but a taste of the city's rich history.\n\n📍Conwell Coffee Hall\n6 Hanover St, NYC (off Wall Street, downtown Manhattan)\n\n✔️ Tag someone you would bring here\n\n#nychiddengems #coffeeshopnyc #conwellcoffeehall #coffeehall #nyccafe #uniquenyc #discovernyc #downtownnyc #wallstreetnyc #oldnewyork #downtownmanhattan #explorenyc #nycgems #nycgo #visitnyc #ilovenewyork #historicnyc #mustvisitnyc"
+    "notes": "A historic downtown Manhattan cafe serving coffee in a former bank building."
   },
   {
-    "name": "angel_indian_restaurant",
-    "location": "Angel Indian Restaurant, 74-14, 37th Road, Queens, Queens County, New York, 11372, United States",
+    "name": "Angel Indian Restaurant",
+    "location": "Jackson Heights, Queens",
     "lat": 40.7472116,
     "lng": -73.8908958,
     "ig_url": "https://www.instagram.com/reel/C6r4xAruETR/",
-    "notes": "Still thinking about that biryani and butter chicken🔥🙌🏾\n\n📍 @angel_indian_restaurant\n\n#nycfood #queens #indianfood #foodreview #infatuation #biryani #butterchicken"
+    "notes": "A Queens Indian restaurant praised for its biryani and butter chicken."
+  },
+  {
+    "name": "Carnitas el Viejon",
+    "location": "30th Ave, Astoria, Queens",
+    "lat": 40.7666967,
+    "lng": -73.9215824,
+    "ig_url": "https://www.instagram.com/reel/C5qoH1LOeE9/",
+    "notes": "A food truck operating outside a Flushing Bank in Astoria serving standout carnitas tacos."
+  },
+  {
+    "name": "NY Dosas",
+    "location": "Greenwich Village, Manhattan",
+    "lat": 40.7308778,
+    "lng": -73.9988189,
+    "ig_url": "https://www.instagram.com/reel/C5ntXk_NIW-/",
+    "notes": "A famous vegan dosa food cart operating in Washington Square Park since 2001."
+  },
+  {
+    "name": "Benfaremo - The Lemon Ice King of Corona",
+    "location": "52-02 108th St, Corona, Queens",
+    "lat": 40.7430958,
+    "lng": -73.8551533,
+    "ig_url": "https://www.instagram.com/reel/C6btNc7u-LA/",
+    "notes": "A legendary Italian ice institution in Corona, Queens."
+  },
+  {
+    "name": "The Last Stop",
+    "location": "5977 Broadway, Riverdale, Bronx",
+    "lat": 40.8897501,
+    "lng": -73.8985352,
+    "ig_url": "https://www.instagram.com/reel/C51oLNzv22i/",
+    "notes": "An Indian family-owned bar in the Bronx offering an Indo-American menu featuring butter chicken wings and creative burgers."
   },
   {
     "name": "Streecha",
-    "location": "Streecha Ukrainian Kitchen, 33, East 7th Street, East Village, Manhattan Community Board 3, Manhattan, New York County, New York, 10003, United States",
+    "location": "East Village, Manhattan",
     "lat": 40.7284522,
     "lng": -73.9889619,
     "ig_url": "https://www.instagram.com/reel/C4YEx5uu8b_/",
-    "notes": "My Favorite Hidden Restaurant in NYC! @streecha #nyc #newyork #foodie #hidden #secret #ukraine"
+    "notes": "A hidden Ukrainian restaurant in NYC serving traditional food."
   },
   {
     "name": "Punjabi Deli",
-    "location": "Punjabi Deli & Grocery, 114, East 1st Street, Manhattan Community Board 3, Manhattan, New York County, New York, 10009, United States",
+    "location": "East Village, Manhattan",
     "lat": 40.7226466,
     "lng": -73.986706,
     "ig_url": "https://www.instagram.com/reel/C5Lo5KAuSc2/",
-    "notes": "This Indian Deli has an Amazing Budget Meal! #nyc #nycfood #cheapeats #punjabideli @punjabidelinyc"
+    "notes": "An Indian deli known for offering an amazing budget meal."
+  },
+  {
+    "name": "Great NY Noodletown",
+    "location": "Chinatown, Manhattan",
+    "lat": 40.7149725,
+    "lng": -73.9970927,
+    "ig_url": "https://www.instagram.com/reel/C5Rt3GYvF6u/",
+    "notes": "An affordable gem featured on the NY Times 100 Best Restaurant list."
+  },
+  {
+    "name": "Sesilya",
+    "location": "5th Ave, Brooklyn, NY, Park Slope, Brooklyn",
+    "lat": 40.6607893,
+    "lng": -73.9940047,
+    "ig_url": "https://www.instagram.com/p/DgIz50knx5G/",
+    "notes": "Sesilya is a traditional Georgian restaurant offering authentic dishes like khachapuri and khinkali from acclaimed chef Khatuna Salukvadze."
+  },
+  {
+    "name": "Ninth Ward",
+    "location": "199 2nd Ave, New York, NY 10003, East Village, Manhattan",
+    "lat": 40.7314385,
+    "lng": -73.9859956,
+    "ig_url": "https://www.instagram.com/reel/DcfNOHvOGdS/",
+    "notes": "Ninth Ward is a lively neighborhood spot bringing New Orleans vibes and classic New Orleans food and drinks to the East Village."
+  },
+  {
+    "name": "Bernie and Herb's",
+    "location": "33 E 17th St, New York, NY 10003, Union Square, Manhattan",
+    "lat": 40.7369258,
+    "lng": -73.9896011,
+    "ig_url": "https://www.instagram.com/p/DbtFJCcAYm0/",
+    "notes": "Bernie and Herb's is a new bar taking over the former VIP room of Coffee Shop, resurrecting the iconic glowing sign with affordable drinks and bites."
+  },
+  {
+    "name": "Tokyo Record Bar",
+    "location": "127 MacDougal St, New York, NY 10012, West Village, Manhattan",
+    "lat": 40.7324312,
+    "lng": -73.9985586,
+    "ig_url": "https://www.instagram.com/reel/DN8eFx7DqHm/",
+    "notes": "Tokyo Record Bar is an intimate subterranean spot offering a 7-course tasting menu paired with guest-curated vinyl music on a high-end sound system."
+  },
+  {
+    "name": "BierWax",
+    "location": "556 Vanderbilt Ave, Brooklyn, NY 11238, Prospect Heights, Brooklyn",
+    "lat": 40.6800168,
+    "lng": -73.9682848,
+    "ig_url": "https://www.instagram.com/reel/DGbtl2wuJL-/",
+    "notes": "A Black-owned craft beer and vinyl listening bar hosting DJ sets in Prospect Heights."
+  },
+  {
+    "name": "Tony's DiNapoli",
+    "location": "147 W 43rd St, New York, NY 10036, Midtown Manhattan, Manhattan",
+    "lat": 40.756498,
+    "lng": -73.985397,
+    "ig_url": "https://www.instagram.com/reel/DEFq24YRWS2/",
+    "notes": "A classic spot known for family-style Italian fare and chicken parmigiana."
+  },
+  {
+    "name": "J'aime Patisserie",
+    "location": "208 Malcolm X Blvd, Brooklyn, NY 11221, Bedford-Stuyvesant, Brooklyn",
+    "lat": 40.6861313,
+    "lng": -73.929959,
+    "ig_url": "https://www.instagram.com/reel/C8C8T4iPxAu/",
+    "notes": "A Black-owned neighborhood bakery expanding the culinary community in Bed-Stuy."
+  },
+  {
+    "name": "Montagu's Gusto",
+    "location": "Manhattan, NYC, NY, Manhattan",
+    "lat": 40.7456827,
+    "lng": -73.9754601,
+    "ig_url": "https://www.instagram.com/reel/C6pG7njx81E/",
+    "notes": "A Manhattan sandwich spot known for creative, flavor-packed deli sandwiches."
+  },
+  {
+    "name": "Hector's Cafe & Diner",
+    "location": "44 Little W 12th St, New York, NY 10014, Meatpacking District, Manhattan",
+    "lat": 40.7405564,
+    "lng": -74.0088126,
+    "ig_url": "https://www.instagram.com/reel/C6tV3NAuAum/",
+    "notes": "A classic, long-standing diner nestled in the historic Meatpacking District."
   }
 ]
