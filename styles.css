@@ -240,19 +240,6 @@ button {
   color: #9aa29c;
 }
 
-.search kbd {
-  display: grid;
-  width: 19px;
-  height: 20px;
-  flex: 0 0 auto;
-  place-items: center;
-  border: 1px solid #e5e8e2;
-  border-radius: 5px;
-  color: #8b948d;
-  font-family: inherit;
-  font-size: 11px;
-}
-
 .result-count {
   min-height: 15px;
   margin: 12px 0 4px;
@@ -366,6 +353,10 @@ button {
   border-right: 0;
 }
 
+.mobile-view-switcher {
+  display: none;
+}
+
 .map-message {
   position: absolute;
   z-index: 600;
@@ -464,7 +455,7 @@ button {
   border: 0;
 }
 
-@media (max-width: 700px) {
+@media (max-width: 768px) {
   .topbar {
     flex-basis: 62px;
     padding: 0 14px;
@@ -503,7 +494,7 @@ button {
   }
 
   .button-toggle {
-    min-width: 76px;
+    display: none;
   }
 
   .sidebar {
@@ -558,8 +549,77 @@ button {
     border-top: 0;
   }
 
-  .map-message {
+  .mobile-view-switcher {
+    position: absolute;
+    z-index: 650;
     top: 12px;
+    left: 50%;
+    display: flex;
+    gap: 3px;
+    padding: 4px;
+    transform: translateX(-50%);
+    border: 1px solid #e5e8e2;
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 4px 16px #17251d1a;
+  }
+
+  .mobile-view-tab {
+    min-width: 72px;
+    min-height: 34px;
+    padding: 0 13px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #69756d;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .mobile-view-tab[aria-selected="true"] {
+    background: var(--green);
+    color: #fff;
+  }
+
+  .mobile-view-tab:focus-visible {
+    outline: 2px solid #83a28c;
+    outline-offset: 2px;
+  }
+
+  .workspace.mobile-map .sidebar {
+    display: none;
+  }
+
+  .workspace.mobile-list .map-panel {
+    display: none;
+  }
+
+  .workspace.mobile-list .sidebar,
+  .workspace.mobile-list.sidebar-collapsed .sidebar {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    transform: none;
+    overflow: hidden;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .workspace.mobile-list .sidebar::before {
+    display: none;
+  }
+
+  .workspace.mobile-list .sidebar-heading {
+    padding: 62px 17px 6px;
+  }
+
+  .map-message {
+    top: 60px;
   }
 }
 

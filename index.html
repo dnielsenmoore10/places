@@ -43,7 +43,37 @@
       </header>
 
       <div class="workspace" id="workspace">
-        <aside class="sidebar" id="sidebar" aria-label="Restaurant list">
+        <div class="mobile-view-switcher" role="tablist" aria-label="Choose map or list view">
+          <button
+            class="mobile-view-tab"
+            id="map-tab"
+            type="button"
+            role="tab"
+            aria-controls="map-panel"
+            aria-selected="true"
+            tabindex="0"
+          >
+            Map
+          </button>
+          <button
+            class="mobile-view-tab"
+            id="list-tab"
+            type="button"
+            role="tab"
+            aria-controls="sidebar"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            List
+          </button>
+        </div>
+        <aside
+          class="sidebar"
+          id="sidebar"
+          role="tabpanel"
+          aria-labelledby="list-tab"
+          aria-label="Restaurant list"
+        >
           <div class="sidebar-heading">
             <p class="eyebrow">DM's NYC SHORTLIST</p>
             <h1>Find a new fave</h1>
@@ -57,7 +87,6 @@
                 placeholder="Search name, area, notes…"
                 autocomplete="off"
               >
-              <kbd>/</kbd>
             </label>
             <p class="result-count" id="result-count" aria-live="polite"></p>
           </div>
@@ -70,7 +99,13 @@
           </div>
         </aside>
 
-        <section class="map-panel" aria-label="Restaurant map">
+        <section
+          class="map-panel"
+          id="map-panel"
+          role="tabpanel"
+          aria-labelledby="map-tab"
+          aria-label="Restaurant map"
+        >
           <div id="map" role="application" aria-label="Interactive map of restaurants in New York City"></div>
           <div class="map-message" id="map-message" role="status" hidden></div>
         </section>

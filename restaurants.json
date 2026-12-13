@@ -57,11 +57,11 @@
   },
   {
     "name": "Kings Co Imperial",
-    "location": "Park Slope, Brooklyn",
-    "lat": 40.673081,
-    "lng": -73.9835854,
-    "ig_url": "https://www.instagram.com/p/Dfk2R2HGycZ/",
-    "notes": "A Chinese restaurant offering great noodle bowls and lunch box options at its third location."
+    "location": "357 3rd St, Park Slope, Brooklyn",
+    "lat": 40.6731583,
+    "lng": -73.9835152,
+    "ig_url": "https://www.instagram.com/p/DbTdzbDlnBV/",
+    "notes": "A Chinese restaurant outpost offering handmade dumplings, wok dishes, and craft cocktails in a stylish setting."
   },
   {
     "name": "El Sabroso",
@@ -120,14 +120,6 @@
     "notes": "A world-renowned cocktail bar famous for its innovative, spice-forward drink menus."
   },
   {
-    "name": "Shania’s Max Bet",
-    "location": "317 Third Ave, Gowanus, Brooklyn",
-    "lat": 40.676347,
-    "lng": -73.9867284,
-    "ig_url": "https://www.instagram.com/p/DbeZh5FgU2B/",
-    "notes": "A vibrant new neighborhood bar taking over the former Dirty Precious space."
-  },
-  {
     "name": "Vato",
     "location": "Vato, 226, 7th Avenue, Park Slope, Brooklyn, Kings County, New York, 11215, United States",
     "lat": 40.6702295,
@@ -142,14 +134,6 @@
     "lng": -73.9750514,
     "ig_url": "https://www.instagram.com/p/Dbd6q1TCQ_a/",
     "notes": "A restaurant preparing fresh Lanzhou-style hand-pulled noodles and traditional Chinese appetizers."
-  },
-  {
-    "name": "Kings Co Imperial",
-    "location": "357 3rd St, Park Slope, Brooklyn",
-    "lat": 40.6731583,
-    "lng": -73.9835152,
-    "ig_url": "https://www.instagram.com/p/DbTdzbDlnBV/",
-    "notes": "A Chinese restaurant outpost offering handmade dumplings, wok dishes, and craft cocktails in a stylish setting."
   },
   {
     "name": "Morgan’s Brooklyn Barbecue",
@@ -192,14 +176,6 @@
     "notes": "A Puerto Rican comfort food spot serving authentic island dishes like mofongo, empanadas, and bistec encebollado."
   },
   {
-    "name": "Kings Co Imperial",
-    "location": "357 3rd St, Park Slope, Brooklyn",
-    "lat": 40.6731583,
-    "lng": -73.9835152,
-    "ig_url": "https://www.instagram.com/p/DXW9q09FdZ0/",
-    "notes": "A Chinese-American restaurant bringing traditional wok techniques and handmade dumplings to Park Slope."
-  },
-  {
     "name": "Drums & Flats",
     "location": "Park Slope, Brooklyn",
     "lat": 40.6813372,
@@ -214,14 +190,6 @@
     "lng": -73.9904912,
     "ig_url": "https://www.instagram.com/reel/DSgAwiBEu5m/",
     "notes": "A world-famous cocktail bar known for its inventive, design-driven drinks and must-visit status in NYC."
-  },
-  {
-    "name": "Vato",
-    "location": "Park Slope, Brooklyn",
-    "lat": 40.6702295,
-    "lng": -73.9790008,
-    "ig_url": "https://www.instagram.com/p/DRUrPDpEQoI/",
-    "notes": "A popular new spot known for Mexican pastries and Northern Mexican-style burritos on homemade sourdough flour tortillas."
   },
   {
     "name": "Mr. Nancy’s",
@@ -608,14 +576,6 @@
     "notes": "Chef Marc Murphy's TriBeCa spot offering a 4-course curated menu three days a month."
   },
   {
-    "name": "Brennan & Carr",
-    "location": "Marine Park, Brooklyn",
-    "lat": 40.6002605,
-    "lng": -73.9420963,
-    "ig_url": "https://www.instagram.com/reel/C8uy9X0v0ER/",
-    "notes": "A classic local spot recommended for a must-try roast beef sandwich."
-  },
-  {
     "name": "Thai Diner",
     "location": "186 Mott St, Nolita, Manhattan",
     "lat": 40.7207443,
@@ -672,28 +632,12 @@
     "notes": "A Pan-Asian noodle shop in Park Slope serving simple, well-crafted noodle dishes and small plates."
   },
   {
-    "name": "Conwell Coffee Hall",
-    "location": "Financial District, Manhattan",
-    "lat": 40.7054382,
-    "lng": -74.0091433,
-    "ig_url": "https://www.instagram.com/reel/C6oS0X3OqzX/",
-    "notes": "A hidden coffee shop located inside a historic bank."
-  },
-  {
     "name": "Abuqir Seafood Restaurant",
     "location": "Astoria, Queens",
     "lat": 40.7684749,
     "lng": -73.9110614,
     "ig_url": "https://www.instagram.com/reel/C6ZNKiWOlo1/",
     "notes": "A Queens seafood spot known for grilled fish, shrimp, scallops, and flavorful mezze."
-  },
-  {
-    "name": "Conwell Coffee Hall",
-    "location": "6 Hanover St, Financial District, Manhattan",
-    "lat": 40.7054382,
-    "lng": -74.0091433,
-    "ig_url": "https://www.instagram.com/reel/C7XF3kCpwFa/",
-    "notes": "A historic downtown Manhattan cafe serving coffee in a former bank building."
   },
   {
     "name": "Angel Indian Restaurant",

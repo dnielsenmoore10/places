@@ -5,6 +5,7 @@ const TILE_URL = "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png";
 
 const workspace = document.querySelector("#workspace");
 const sidebar = document.querySelector("#sidebar");
+const mapPanel = document.querySelector("#map-panel");
 const toggleButton = document.querySelector("#sidebar-toggle");
 const locateButton = document.querySelector("#locate-button");
 const searchInput = document.querySelector("#search-input");
@@ -12,6 +13,9 @@ const restaurantList = document.querySelector("#restaurant-list");
 const resultCount = document.querySelector("#result-count");
 const placeCount = document.querySelector("#place-count");
 const mapMessage = document.querySelector("#map-message");
+const mobileMapTab = document.querySelector("#map-tab");
+const mobileListTab = document.querySelector("#list-tab");
+const mobileViewport = window.matchMedia("(max-width: 768px)");
 
 const map = L.map("map", { zoomControl: false }).setView([40.7128, -73.98], 12);
 L.control.zoom({ position: "bottomright" }).addTo(map);
@@ -25,6 +29,7 @@ L.tileLayer(TILE_URL, {
 const pinsLayer = L.featureGroup().addTo(map);
 const entries = [];
 let currentLocationMarker;
+let mobileView = "map";
 
 function showMapMessage(message) {
   mapMessage.textContent = message;
@@ -146,12 +151,17 @@ function renderList(matches) {
 
     item.append(number, copy);
     item.addEventListener("click", () => {
-      map.flyTo(marker.getLatLng(), Math.max(map.getZoom(), 15), {
-        duration: 0.65,
-      });
-      marker.openPopup();
-      if (window.matchMedia("(max-width: 700px)").matches) {
-        setSidebarOpen(false);
+      const showOnMap = () => {
+        map.flyTo(marker.getLatLng(), Math.max(map.getZoom(), 15), {
+          duration: 0.65,
+        });
+        marker.openPopup();
+      };
+      if (mobileViewport.matches) {
+        setMobileView("map");
+        window.requestAnimationFrame(showOnMap);
+      } else {
+        showOnMap();
       }
     });
     fragment.append(item);
@@ -170,12 +180,50 @@ function applySearch() {
 }
 
 function setSidebarOpen(open) {
+  if (mobileViewport.matches) {
+    setMobileView(open ? "list" : "map");
+    return;
+  }
   workspace.classList.toggle("sidebar-collapsed", !open);
   toggleButton.setAttribute("aria-expanded", String(open));
   toggleButton.textContent = open ? "Hide list" : "Show list";
   sidebar.setAttribute("aria-hidden", String(!open));
   sidebar.inert = !open;
   window.setTimeout(() => map.invalidateSize({ pan: false }), 220);
+}
+
+function setMobileView(view) {
+  if (!mobileViewport.matches) return;
+
+  mobileView = view;
+  const showList = view === "list";
+  workspace.classList.toggle("mobile-list", showList);
+  workspace.classList.toggle("mobile-map", !showList);
+  sidebar.setAttribute("aria-hidden", String(!showList));
+  sidebar.inert = !showList;
+  mapPanel.setAttribute("aria-hidden", String(showList));
+  mapPanel.inert = showList;
+  mobileMapTab.setAttribute("aria-selected", String(!showList));
+  mobileMapTab.tabIndex = showList ? -1 : 0;
+  mobileListTab.setAttribute("aria-selected", String(showList));
+  mobileListTab.tabIndex = showList ? 0 : -1;
+  toggleButton.setAttribute("aria-expanded", String(showList));
+  window.requestAnimationFrame(() => map.invalidateSize({ pan: false }));
+}
+
+function updateResponsiveView() {
+  if (mobileViewport.matches) {
+    setMobileView(mobileView);
+    return;
+  }
+
+  workspace.classList.remove("mobile-map", "mobile-list");
+  const sidebarOpen = !workspace.classList.contains("sidebar-collapsed");
+  sidebar.setAttribute("aria-hidden", String(!sidebarOpen));
+  sidebar.inert = !sidebarOpen;
+  mapPanel.setAttribute("aria-hidden", "false");
+  mapPanel.inert = false;
+  window.requestAnimationFrame(() => map.invalidateSize({ pan: false }));
 }
 
 function showLoadError(message) {
@@ -267,19 +315,21 @@ toggleButton.addEventListener("click", () => {
   setSidebarOpen(workspace.classList.contains("sidebar-collapsed"));
 });
 
+mobileMapTab.addEventListener("click", () => setMobileView("map"));
+mobileListTab.addEventListener("click", () => setMobileView("list"));
+document.querySelector(".mobile-view-switcher").addEventListener("keydown", (event) => {
+  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+  event.preventDefault();
+  const nextTab = event.target === mobileMapTab ? mobileListTab : mobileMapTab;
+  setMobileView(nextTab === mobileListTab ? "list" : "map");
+  nextTab.focus();
+});
+mobileViewport.addEventListener("change", updateResponsiveView);
+updateResponsiveView();
+
 searchInput.addEventListener("input", applySearch);
 
 document.addEventListener("keydown", (event) => {
-  if (
-    event.key === "/" &&
-    !event.metaKey &&
-    !event.ctrlKey &&
-    !event.altKey &&
-    !["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName)
-  ) {
-    event.preventDefault();
-    searchInput.focus();
-  }
   if (event.key === "Escape" && document.activeElement === searchInput) {
     searchInput.value = "";
     applySearch();
