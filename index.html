@@ -25,21 +25,7 @@
             <small>DM's saved places</small>
           </span>
         </a>
-        <div class="topbar-actions">
-          <span class="place-count" id="place-count" aria-live="polite">Loading places…</span>
-          <button class="button button-locate" id="locate-button" type="button">
-            <span aria-hidden="true">◎</span> Locate me
-          </button>
-          <button
-            class="button button-toggle"
-            id="sidebar-toggle"
-            type="button"
-            aria-controls="sidebar"
-            aria-expanded="true"
-          >
-            Hide list
-          </button>
-        </div>
+        <span class="place-count" id="place-count" aria-live="polite">Loading places…</span>
       </header>
 
       <div class="workspace" id="workspace">
@@ -78,16 +64,25 @@
             <p class="eyebrow">DM's NYC SHORTLIST</p>
             <h1>Find a new fave</h1>
             <p class="intro">A little inspiration, one spot at a time.</p>
-            <label class="search">
-              <span class="search-icon" aria-hidden="true">⌕</span>
-              <span class="visually-hidden">Search restaurants</span>
-              <input
-                id="search-input"
-                type="search"
-                placeholder="Search name, area, notes…"
-                autocomplete="off"
-              >
-            </label>
+            <div class="search-row">
+              <label class="search">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <span class="visually-hidden">Search restaurants</span>
+                <input
+                  id="search-input"
+                  type="search"
+                  placeholder="Search name, area, notes…"
+                  autocomplete="off"
+                >
+              </label>
+              <span
+                class="distance-sort-status"
+                id="distance-sort-status"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></span>
+            </div>
             <p class="result-count" id="result-count" aria-live="polite"></p>
           </div>
           <div class="restaurant-list" id="restaurant-list" aria-live="polite">
@@ -109,6 +104,19 @@
           <div id="map" role="application" aria-label="Interactive map of restaurants in New York City"></div>
           <div class="map-message" id="map-message" role="status" hidden></div>
         </section>
+        <button
+          class="locate-control"
+          id="locate-button"
+          type="button"
+          aria-label="Center on my location"
+          title="Center on my location"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="6.25"></circle>
+            <circle cx="12" cy="12" r="1.5"></circle>
+            <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"></path>
+          </svg>
+        </button>
       </div>
     </main>
 

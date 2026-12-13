@@ -100,61 +100,10 @@ button {
   font-size: 11px;
 }
 
-.topbar-actions {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-}
-
 .place-count {
-  margin-right: 7px;
   color: var(--muted);
   font-size: 12px;
   font-weight: 600;
-}
-
-.button {
-  display: inline-flex;
-  min-height: 38px;
-  gap: 8px;
-  align-items: center;
-  justify-content: center;
-  padding: 0 14px;
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  background: var(--paper);
-  cursor: pointer;
-  font-size: 12px;
-  font-weight: 700;
-  transition: background 140ms ease, border-color 140ms ease, transform 140ms ease;
-}
-
-.button:hover {
-  border-color: #cbd4cc;
-  background: #f7faf7;
-}
-
-.button:active {
-  transform: translateY(1px);
-}
-
-.button-locate {
-  color: var(--green);
-}
-
-.button-locate span {
-  font-size: 17px;
-}
-
-.button-toggle {
-  border-color: var(--green);
-  background: var(--green);
-  color: white;
-}
-
-.button-toggle:hover {
-  border-color: #194b39;
-  background: #194b39;
 }
 
 .workspace {
@@ -172,7 +121,6 @@ button {
   flex-direction: column;
   background: var(--paper);
   border-right: 1px solid var(--line);
-  transition: width 180ms ease, min-width 180ms ease, transform 180ms ease;
 }
 
 .sidebar-heading {
@@ -202,8 +150,16 @@ button {
   font-size: 12px;
 }
 
+.search-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
 .search {
   display: flex;
+  min-width: 0;
+  flex: 1;
   height: 42px;
   align-items: center;
   padding: 0 11px;
@@ -238,6 +194,31 @@ button {
 
 .search input::placeholder {
   color: #9aa29c;
+}
+
+.distance-sort-status {
+  display: inline-flex;
+  min-height: 30px;
+  flex: 0 0 auto;
+  align-items: center;
+  padding: 0 9px;
+  border: 1px solid #e3ebe3;
+  border-radius: 999px;
+  background: #f3f7f2;
+  color: #54705b;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.distance-sort-status[hidden] {
+  display: none;
+}
+
+.distance-sort-status-error {
+  border-color: #f0dfd6;
+  background: #fff7f2;
+  color: #9a5a3d;
 }
 
 .result-count {
@@ -314,6 +295,20 @@ button {
   line-height: 1.45;
 }
 
+.distance-badge {
+  display: inline-flex;
+  width: max-content;
+  align-items: center;
+  margin-top: 5px;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: #edf4ef;
+  color: #42684d;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
 .sidebar-footer {
   display: flex;
   min-height: 42px;
@@ -340,17 +335,57 @@ button {
   background: #e9eeea;
 }
 
+.locate-control {
+  position: absolute;
+  z-index: 1001;
+  right: 10px;
+  bottom: 82px;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #dfe5df;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 3px 12px #17251d24;
+  color: var(--green);
+  cursor: pointer;
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.locate-control:hover {
+  transform: translateY(-1px);
+  background: #f5faf5;
+}
+
+.locate-control:disabled {
+  cursor: progress;
+}
+
+.locate-control[aria-busy="true"] svg {
+  animation: locate-spin 0.9s linear infinite;
+}
+
+.locate-control svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 1.8;
+}
+
+@keyframes locate-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 #map {
   width: 100%;
   height: 100%;
   background: #edf0ec;
-}
-
-.workspace.sidebar-collapsed .sidebar {
-  width: 0;
-  min-width: 0;
-  overflow: hidden;
-  border-right: 0;
 }
 
 .mobile-view-switcher {
@@ -414,6 +449,10 @@ button {
   line-height: 1.5;
 }
 
+.popup-distance {
+  margin: -4px 0 10px;
+}
+
 .popup-notes {
   max-height: 140px;
   overflow: auto;
@@ -455,6 +494,25 @@ button {
   border: 0;
 }
 
+.current-location-marker {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: location-pulse 1.8s ease-out infinite;
+}
+
+@keyframes location-pulse {
+  0%,
+  100% {
+    opacity: 0.95;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.55;
+    transform: scale(1.7);
+  }
+}
+
 @media (max-width: 768px) {
   .topbar {
     flex-basis: 62px;
@@ -479,22 +537,9 @@ button {
     font-size: 10px;
   }
 
-  .topbar-actions {
-    gap: 7px;
-  }
-
   .place-count {
-    display: none;
-  }
-
-  .button {
-    min-height: 35px;
-    padding: 0 10px;
     font-size: 10px;
-  }
-
-  .button-toggle {
-    display: none;
+    white-space: nowrap;
   }
 
   .sidebar {
@@ -507,7 +552,6 @@ button {
     border-right: 0;
     border-radius: 15px 15px 0 0;
     box-shadow: 0 -12px 36px #15251c14;
-    transition: transform 200ms ease;
   }
 
   .sidebar::before {
@@ -538,21 +582,13 @@ button {
   }
 
   .sidebar-footer {
-    min-height: 34px;
-  }
-
-  .workspace.sidebar-collapsed .sidebar {
-    width: 100%;
-    min-width: 0;
-    transform: translateY(calc(100% + 15px));
-    overflow: hidden;
-    border-top: 0;
+    display: none;
   }
 
   .mobile-view-switcher {
-    position: absolute;
-    z-index: 650;
-    top: 12px;
+    position: fixed;
+    z-index: 1000;
+    bottom: 20px;
     left: 50%;
     display: flex;
     gap: 3px;
@@ -562,6 +598,14 @@ button {
     border-radius: 11px;
     background: #fff;
     box-shadow: 0 4px 16px #17251d1a;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .locate-control {
+    position: fixed;
+    right: 16px;
+    bottom: 20px;
   }
 
   .mobile-view-tab {
@@ -595,8 +639,7 @@ button {
     display: none;
   }
 
-  .workspace.mobile-list .sidebar,
-  .workspace.mobile-list.sidebar-collapsed .sidebar {
+  .workspace.mobile-list .sidebar {
     position: absolute;
     inset: 0;
     display: flex;
@@ -615,7 +658,11 @@ button {
   }
 
   .workspace.mobile-list .sidebar-heading {
-    padding: 62px 17px 6px;
+    padding: 14px 17px 6px;
+  }
+
+  .workspace.mobile-list .restaurant-list {
+    padding: 0 10px 84px;
   }
 
   .map-message {
@@ -629,5 +676,10 @@ button {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .locate-control[aria-busy="true"] svg,
+  .current-location-marker {
+    animation: none;
   }
 }

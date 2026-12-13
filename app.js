@@ -6,13 +6,14 @@ const TILE_URL = "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png";
 const workspace = document.querySelector("#workspace");
 const sidebar = document.querySelector("#sidebar");
 const mapPanel = document.querySelector("#map-panel");
-const toggleButton = document.querySelector("#sidebar-toggle");
 const locateButton = document.querySelector("#locate-button");
 const searchInput = document.querySelector("#search-input");
 const restaurantList = document.querySelector("#restaurant-list");
 const resultCount = document.querySelector("#result-count");
 const placeCount = document.querySelector("#place-count");
 const mapMessage = document.querySelector("#map-message");
+const distanceSortStatus = document.querySelector("#distance-sort-status");
+const mobileViewSwitcher = document.querySelector(".mobile-view-switcher");
 const mobileMapTab = document.querySelector("#map-tab");
 const mobileListTab = document.querySelector("#list-tab");
 const mobileViewport = window.matchMedia("(max-width: 768px)");
@@ -30,6 +31,7 @@ const pinsLayer = L.featureGroup().addTo(map);
 const entries = [];
 let currentLocationMarker;
 let mobileView = "map";
+let currentCoordinates;
 
 function showMapMessage(message) {
   mapMessage.textContent = message;
@@ -39,6 +41,29 @@ function showMapMessage(message) {
 function clearMapMessage() {
   mapMessage.hidden = true;
   mapMessage.textContent = "";
+}
+
+function setDistanceSortStatus(message, isError = false) {
+  distanceSortStatus.textContent = message;
+  distanceSortStatus.hidden = !message;
+  distanceSortStatus.classList.toggle("distance-sort-status-error", isError);
+}
+
+function formatDistance(miles) {
+  return `${miles.toFixed(1)} mi`;
+}
+
+function distanceInMiles([latitude1, longitude1], [latitude2, longitude2]) {
+  const radians = (degrees) => (degrees * Math.PI) / 180;
+  const latitudeDifference = radians(latitude2 - latitude1);
+  const longitudeDifference = radians(longitude2 - longitude1);
+  const haversine =
+    Math.sin(latitudeDifference / 2) ** 2 +
+    Math.cos(radians(latitude1)) *
+      Math.cos(radians(latitude2)) *
+      Math.sin(longitudeDifference / 2) ** 2;
+  const clamped = Math.min(1, Math.max(0, haversine));
+  return 3958.7613 * 2 * Math.atan2(Math.sqrt(clamped), Math.sqrt(1 - clamped));
 }
 
 function instagramURL(value) {
@@ -68,6 +93,16 @@ function makePopup(restaurant) {
     location.className = "popup-location";
     location.textContent = restaurant.location;
     content.append(location);
+  }
+
+  if (Number.isFinite(restaurant.distanceMiles)) {
+    const distance = document.createElement("p");
+    distance.className = "popup-distance";
+    const badge = document.createElement("span");
+    badge.className = "distance-badge";
+    badge.textContent = formatDistance(restaurant.distanceMiles);
+    distance.append(badge);
+    content.append(distance);
   }
 
   if (restaurant.notes) {
@@ -103,13 +138,18 @@ function makePopup(restaurant) {
 
 function visibleEntries() {
   const query = searchInput.value.trim().toLocaleLowerCase();
-  if (!query) return entries;
-  return entries.filter(({ restaurant }) =>
-    [restaurant.name, restaurant.location, restaurant.notes]
-      .join(" ")
-      .toLocaleLowerCase()
-      .includes(query),
-  );
+  const matches = query
+    ? entries.filter(({ restaurant }) =>
+        [restaurant.name, restaurant.location, restaurant.notes]
+          .join(" ")
+          .toLocaleLowerCase()
+          .includes(query),
+      )
+    : [...entries];
+  if (currentCoordinates) {
+    matches.sort((first, second) => first.distanceMiles - second.distanceMiles);
+  }
+  return matches;
 }
 
 function renderList(matches) {
@@ -125,7 +165,7 @@ function renderList(matches) {
   }
 
   const fragment = document.createDocumentFragment();
-  matches.forEach(({ restaurant, marker }, index) => {
+  matches.forEach(({ restaurant, marker, distanceMiles }, index) => {
     const item = document.createElement("button");
     item.className = "restaurant-card";
     item.type = "button";
@@ -147,6 +187,13 @@ function renderList(matches) {
       location.className = "card-location";
       location.textContent = restaurant.location;
       copy.append(location);
+    }
+
+    if (Number.isFinite(distanceMiles)) {
+      const distance = document.createElement("span");
+      distance.className = "distance-badge";
+      distance.textContent = formatDistance(distanceMiles);
+      copy.append(distance);
     }
 
     item.append(number, copy);
@@ -179,19 +226,6 @@ function applySearch() {
   }`;
 }
 
-function setSidebarOpen(open) {
-  if (mobileViewport.matches) {
-    setMobileView(open ? "list" : "map");
-    return;
-  }
-  workspace.classList.toggle("sidebar-collapsed", !open);
-  toggleButton.setAttribute("aria-expanded", String(open));
-  toggleButton.textContent = open ? "Hide list" : "Show list";
-  sidebar.setAttribute("aria-hidden", String(!open));
-  sidebar.inert = !open;
-  window.setTimeout(() => map.invalidateSize({ pan: false }), 220);
-}
-
 function setMobileView(view) {
   if (!mobileViewport.matches) return;
 
@@ -207,8 +241,9 @@ function setMobileView(view) {
   mobileMapTab.tabIndex = showList ? -1 : 0;
   mobileListTab.setAttribute("aria-selected", String(showList));
   mobileListTab.tabIndex = showList ? 0 : -1;
-  toggleButton.setAttribute("aria-expanded", String(showList));
-  window.requestAnimationFrame(() => map.invalidateSize({ pan: false }));
+  if (!showList) {
+    window.requestAnimationFrame(() => map.invalidateSize({ pan: false }));
+  }
 }
 
 function updateResponsiveView() {
@@ -218,9 +253,8 @@ function updateResponsiveView() {
   }
 
   workspace.classList.remove("mobile-map", "mobile-list");
-  const sidebarOpen = !workspace.classList.contains("sidebar-collapsed");
-  sidebar.setAttribute("aria-hidden", String(!sidebarOpen));
-  sidebar.inert = !sidebarOpen;
+  sidebar.setAttribute("aria-hidden", "false");
+  sidebar.inert = false;
   mapPanel.setAttribute("aria-hidden", "false");
   mapPanel.inert = false;
   window.requestAnimationFrame(() => map.invalidateSize({ pan: false }));
@@ -235,6 +269,20 @@ function showLoadError(message) {
   error.textContent = message;
   restaurantList.append(error);
   showMapMessage(message);
+}
+
+function showLocateError(message) {
+  showMapMessage(message);
+  setDistanceSortStatus("Location unavailable", true);
+}
+
+function setLocating(isLocating) {
+  locateButton.disabled = isLocating;
+  if (isLocating) {
+    locateButton.setAttribute("aria-busy", "true");
+  } else {
+    locateButton.removeAttribute("aria-busy");
+  }
 }
 
 async function loadRestaurants() {
@@ -288,7 +336,7 @@ async function loadRestaurants() {
         );
         card?.scrollIntoView({ block: "nearest", behavior: "smooth" });
       });
-      entries.push({ restaurant, marker });
+      entries.push({ restaurant, marker, distanceMiles: undefined });
     });
 
     placeCount.textContent = `${entries.length} saved ${
@@ -311,13 +359,9 @@ async function loadRestaurants() {
   }
 }
 
-toggleButton.addEventListener("click", () => {
-  setSidebarOpen(workspace.classList.contains("sidebar-collapsed"));
-});
-
 mobileMapTab.addEventListener("click", () => setMobileView("map"));
 mobileListTab.addEventListener("click", () => setMobileView("list"));
-document.querySelector(".mobile-view-switcher").addEventListener("keydown", (event) => {
+mobileViewSwitcher.addEventListener("keydown", (event) => {
   if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
   event.preventDefault();
   const nextTab = event.target === mobileMapTab ? mobileListTab : mobileMapTab;
@@ -339,30 +383,42 @@ document.addEventListener("keydown", (event) => {
 
 locateButton.addEventListener("click", () => {
   if (!("geolocation" in navigator)) {
-    showMapMessage("Location is not available in this browser.");
+    showLocateError("Location is not available in this browser.");
     return;
   }
 
-  locateButton.disabled = true;
-  locateButton.setAttribute("aria-busy", "true");
+  setDistanceSortStatus("");
+  setLocating(true);
   navigator.geolocation.getCurrentPosition(
     ({ coords }) => {
       const position = [coords.latitude, coords.longitude];
-      map.flyTo(position, 15, { duration: 0.8 });
+      currentCoordinates = position;
+      entries.forEach((entry) => {
+        entry.distanceMiles = distanceInMiles(
+          position,
+          [entry.restaurant.lat, entry.restaurant.lng],
+        );
+        entry.restaurant.distanceMiles = entry.distanceMiles;
+        entry.marker.setPopupContent(makePopup(entry.restaurant));
+      });
+      applySearch();
+
       if (currentLocationMarker) map.removeLayer(currentLocationMarker);
       currentLocationMarker = L.circleMarker(position, {
-        radius: 8,
+        radius: 9,
         color: "#fff",
         weight: 3,
-        fillColor: "#4383c3",
-        fillOpacity: 1,
+        fillColor: "#3685d7",
+        fillOpacity: 0.95,
+        className: "current-location-marker",
       })
         .addTo(map)
         .bindPopup("You are here");
+      map.flyTo(position, 15, { duration: 0.8 });
       currentLocationMarker.openPopup();
       clearMapMessage();
-      locateButton.disabled = false;
-      locateButton.removeAttribute("aria-busy");
+      setDistanceSortStatus("Sorted by distance");
+      setLocating(false);
     },
     (error) => {
       const messages = {
@@ -370,9 +426,8 @@ locateButton.addEventListener("click", () => {
         2: "Your location could not be determined. Try again in a moment.",
         3: "Location request timed out. Please try again.",
       };
-      showMapMessage(messages[error.code] || "Unable to get your location.");
-      locateButton.disabled = false;
-      locateButton.removeAttribute("aria-busy");
+      showLocateError(messages[error.code] || "Unable to get your location.");
+      setLocating(false);
     },
     { enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 },
   );
