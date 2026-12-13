@@ -165,15 +165,11 @@ function renderList(matches) {
   }
 
   const fragment = document.createDocumentFragment();
-  matches.forEach(({ restaurant, marker, distanceMiles }, index) => {
+  matches.forEach(({ restaurant, marker, distanceMiles }) => {
     const item = document.createElement("button");
     item.className = "restaurant-card";
     item.type = "button";
     item.setAttribute("aria-label", `Show ${restaurant.name || "saved place"} on map`);
-
-    const number = document.createElement("span");
-    number.className = "card-number";
-    number.textContent = String(index + 1).padStart(2, "0");
 
     const copy = document.createElement("span");
     copy.className = "card-copy";
@@ -189,14 +185,17 @@ function renderList(matches) {
       copy.append(location);
     }
 
+    item.append(copy);
     if (Number.isFinite(distanceMiles)) {
+      const metadata = document.createElement("span");
+      metadata.className = "card-meta";
       const distance = document.createElement("span");
       distance.className = "distance-badge";
       distance.textContent = formatDistance(distanceMiles);
-      copy.append(distance);
+      metadata.append(distance);
+      item.append(metadata);
     }
 
-    item.append(number, copy);
     item.addEventListener("click", () => {
       const showOnMap = () => {
         map.flyTo(marker.getLatLng(), Math.max(map.getZoom(), 15), {
